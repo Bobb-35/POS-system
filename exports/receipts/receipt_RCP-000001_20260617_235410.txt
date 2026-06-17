@@ -1,0 +1,20 @@
+               M-Duka Shop
+              Nairobi, Kenya
+           2026-06-17 23:54:10
+
+Receipt #: RCP-000001
+Cashier  : Bob Nyaande
+------------------------------------------
+Item                  Qty   Price      Sub
+------------------------------------------
+Blue Band 250g         10KES 150.00KES 1500.00
+Colgate Toothpaste      2KES 130.00KES  260.00
+Royco Mchuzi Mix 75    12KES  50.00KES  600.00
+------------------------------------------
+TOTAL                         KES    2360.00
+Payment : Cash
+Tendered: KES 2,500.00
+Change  : KES 140.00
+
+    Thank you for shopping at M-Duka!
+           Asante kwa kununua!

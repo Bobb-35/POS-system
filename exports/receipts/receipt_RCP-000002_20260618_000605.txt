@@ -1,0 +1,20 @@
+               M-Duka Shop
+              Nairobi, Kenya
+           2026-06-18 00:06:05
+
+Receipt #: RCP-000002
+Cashier  : Bob Nyaande
+------------------------------------------
+Item                  Qty   Price      Sub
+------------------------------------------
+Blue Band 250g         10KES 150.00KES 1500.00
+Masaa Exercise Book    20KES  55.00KES 1100.00
+Royco Mchuzi Mix 75    15KES  50.00KES  750.00
+------------------------------------------
+TOTAL                         KES    3350.00
+Payment : Cash
+Tendered: KES 4,000.00
+Change  : KES 650.00
+
+    Thank you for shopping at M-Duka!
+           Asante kwa kununua!
