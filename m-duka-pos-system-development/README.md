@@ -57,8 +57,8 @@ A comprehensive Point of Sale (POS) system built with Python and tkinter, design
 
 2. **Login Credentials**
    - Default admin account:
-     - Username: `admin`
-     - Password: `admin123`
+     - Username: ``
+     - Password: ``
 
 3. **User Roles**
    - **Admin**: Full system access including user management, product management, and reporting
@@ -129,8 +129,8 @@ Edit `mduka_pos/config.py` to customize:
 
 ⚠️ **Important**: Change the default admin password immediately after first login!
 
-- Username: `admin`
-- Password: `admin123`
+- Username: ``
+- Password: ``
 
 ## Features Overview
 
